@@ -48,7 +48,7 @@ export const projectsData = [
     name: "AI Image Generator",
     description: "Generates Images Based On Prompt",
     date: "2024-09-12",
-    demoLink: "solos-ai-image-generator.netlify.app",
+    demoLink: "https://solos-ai-image-generator.netlify.app",
   },
   {
     id: 6,
