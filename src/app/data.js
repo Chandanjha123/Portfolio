@@ -3,9 +3,7 @@ Websites:
 
 - https://github.com/pmndrs/gltfjsx (GLTF JSX for 3D Models)
 - https://lucide.dev/icons/ (Lucide Icons)
-- https://github.com/anuraghazra/github-readme-stats (Github Readme Stats)
-- https://skillicons.dev (Skill Icons to show skills)
-- https://github-readme-streak-stats.herokuapp.com (Github Readme Streak Stats)
+
 
 :root {
   --background: 27 27 27;
@@ -40,17 +38,17 @@ export const projectsData = [
   },
   {
     id: 4,
-    name: "HealthBeat",
-    description: "Monitor heart rate zones",
+    name: "Face Tracker Attendance System",
+    description: "Still In Process",
     date: "2024-05-06",
-    demoLink: "https://healthbeat.example.com",
+    demoLink: "https://github.com/Chandanjha123/FaceTrackerAttendance",
   },
   {
     id: 5,
-    name: "RecipeFinder",
-    description: "Discover new recipes",
+    name: "AI Image Generator",
+    description: "Generates Images Based On Prompt",
     date: "2024-09-12",
-    demoLink: "https://recipefinder.example.com",
+    demoLink: "solos-ai-image-generator.netlify.app",
   },
   {
     id: 6,
@@ -114,7 +112,7 @@ export const BtnList = [
   },
   {
     label: "Resume",
-    link: "https://drive.google.com/file/d/1tP13CM3ZQbZICL1Hp7fqDbFrnB2keCNN/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1TwYmfNPaT6oEyGglYJYiscKqFJOiWClV/view?usp=sharing",
     icon: "resume",
     newTab: true,
   },
