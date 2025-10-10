@@ -31,10 +31,10 @@ export const projectsData = [
   },
   {
     id: 3,
-    name: "Travel Itinerary",
+    name: "Ai-Trip-Planner",
     description: "Plan your travel itinerary",
     date: "2025-09-01",
-    demoLink: "https://github.com/Chandanjha123/Travel-Itineray/tree/master",
+    demoLink: "https://ai-trip-planner-rho-hazel.vercel.app",
   },
   {
     id: 4,
@@ -59,32 +59,12 @@ export const projectsData = [
   },
   {
     id: 7,
-    name: "StudyBuddy",
-    description: "Collaborative learning platform",
+    name: "Car-Rental",
+    description: "Platform That allows you to book luxury car",
     date: "2022-04-18",
-    demoLink: "chandanjhaflappybird.netlify.app",
+    demoLink: "https://ride-ready.vercel.app",
   },
-  {
-    id: 8,
-    name: "TechTalk",
-    description: "Tech news aggregator",
-    date: "2022-11-05",
-    demoLink: "https://techtalk.example.com",
-  },
-  {
-    id: 9,
-    name: "FitTrack",
-    description: "Fitness and workout tracker",
-    date: "2022-03-22",
-    demoLink: "https://fittrack.example.com",
-  },
-  {
-    id: 10,
-    name: "MindfulMoments",
-    description: "Meditation and mindfulness app",
-    date: "2022-02-14",
-    demoLink: "https://mindfulmoments.example.com",
-  },
+
 ];
 
 export const BtnList = [
