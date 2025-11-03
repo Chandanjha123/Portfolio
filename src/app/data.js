@@ -85,9 +85,9 @@ export const BtnList = [
     newTab: true,
   },
   {
-    label: "X",
-    link: "/",
-    icon: "twitter",
+    label: "Leetcode",
+    link: "https://leetcode.com/u/the_solo88",
+    icon: "Leetcode",
     newTab: true,
   },
   {

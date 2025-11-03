@@ -5,9 +5,9 @@ import {
   NotebookText,
   Palette,
   Phone,
-  Twitter,
   User,
 } from "lucide-react";
+import { SiLeetcode } from "react-icons/si";
 import Link from "next/link";
 import React from "react";
 import ResponsiveComponent from "../ResponsiveComponent";
@@ -28,10 +28,10 @@ const getIcon = (icon) => {
       return <Github className="w-full h-auto" strokeWidth={1.5} />;
     case "linkedin":
       return <Linkedin className="w-full h-auto" strokeWidth={1.5} />;
-    case "twitter":
-      return <Twitter className="w-full h-auto" strokeWidth={1.5} />;
+    case "Leetcode":
+        return <SiLeetcode className="w-full h-auto"/>
     case "resume":
-      return <NotebookText className="w-full h-auto" strokeWidth={1.5} />;
+      return <NotebookText className="w-full h-auto" />;
 
     default:
       return <Home className="w-full h-auto" strokeWidth={1.5} />;
