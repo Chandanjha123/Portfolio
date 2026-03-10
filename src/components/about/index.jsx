@@ -36,11 +36,11 @@ const AboutDetails = () => {
         </ItemLayout>
 
         <ItemLayout className={"col-span-full sm:col-span-6 md:col-span-4 !p-0"}>
-          <div className="w-full h-auto">
+          <div className="w-full h-auto object-cover">
             <Image
-              src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chandanjha123&theme=transparent&hide_border=true&title_color=FEFE5B&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false"
-              alt="Chandan Jha's Top Languages"
-              width={500}
+              src="https://leetcard.jacoblin.cool/the_solo88?theme=transparent&font=Noto%20Sans%20Masaram%20Gondi&ext=heatmap"
+              alt="Chandan Jha's LeetCode"
+              width={300}
               height={150}
               className="w-full h-auto"
               unoptimized
@@ -52,8 +52,8 @@ const AboutDetails = () => {
         <ItemLayout className={"col-span-full md:col-span-8 !p-0"}>
           <div className="w-full h-auto">
             <Image
-              src="https://github-readme-stats.vercel.app/api?username=Chandanjha123&theme=transparent&show_icons=true&hide_border=true&title_color=FEFE5B&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false&bg_color=EB545400"
-              alt="Chandan Jha's GitHub Stats"
+              src="https://streak-stats.demolab.com/?user=chandanjha123&theme=transparent&hide_border=true"
+              alt="Chandan Jha's GitHub Streak"
               width={800}
               height={150}
               className="w-full h-auto"

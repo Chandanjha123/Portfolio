@@ -92,7 +92,7 @@ export const BtnList = [
   },
   {
     label: "Resume",
-    link: "https://drive.google.com/file/d/1GGy8y_y366GiAzO53f2HIPlkZQm0VEHD/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1iFpHq9VnzvUuwQqYxvaO5fTGQD58RriI/view?usp=drivesdk",
     icon: "resume",
     newTab: true,
   },
