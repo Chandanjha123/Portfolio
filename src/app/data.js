@@ -64,6 +64,13 @@ export const projectsData = [
     date: "2022-04-18",
     demoLink: "https://ride-ready.vercel.app",
   },
+   {
+    id: 8,
+    name: "repoGPT",
+    description: "A platform that allwos you to know about your repository through AI",
+    date: "2026-12-18",
+    demoLink: "https://repogpt-pied.vercel.app",
+  },
 
 ];
 
@@ -92,7 +99,7 @@ export const BtnList = [
   },
   {
     label: "Resume",
-    link: "https://drive.google.com/file/d/1iFpHq9VnzvUuwQqYxvaO5fTGQD58RriI/view?usp=drivesdk",
+    link: "https://drive.google.com/file/d/1cUFYcjkjYmoqscrc3ad0ABXYc3iYceki/view?usp=sharing",
     icon: "resume",
     newTab: true,
   },

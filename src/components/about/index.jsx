@@ -66,7 +66,7 @@ const AboutDetails = () => {
         <ItemLayout className={"col-span-full"}>
           <div className="w-full h-auto">
             <Image
-              src="https://skillicons.dev/icons?i=bootstrap,css,figma,firebase,git,github,html,js,mongodb,mysql,nextjs,nodejs,npm,react,replit,tailwind,threejs,vercel,vite,vscode,java,python"
+              src="https://skillicons.dev/icons?i=bootstrap,css,figma,firebase,git,github,html,js,mongodb,mysql,nextjs,nodejs,npm,react,replit,tailwind,threejs,vercel,vite,vscode,java,python,docker,springboot,postgresql"
               alt="Chandan Jha's Skills"
               width={1200}
               height={100}
